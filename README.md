@@ -318,3 +318,9 @@ node scripts/verify-checks.mjs
 这套东西是边用边改出来的，不是设计出来的。里面每条判据背后都至少有一次真实的翻车：记忆插件在蒸馏里丢过细节、定时器在会话归档后静默失效、文档和现实打了一星期的架、口癖靠数才发现说了七十几次。
 
 **框架可以抄，判断得自己长。** 所以这里只给骨架和判据，不给「最佳答案」。
+
+## 作者其他项目
+
+- [soda-dsh-todo-nag](https://github.com/Ambulr/soda-dsh-todo-nag) —— DeepSeek Harness 的 todo 纪律守卫
+- [soda-dsh-authoring](https://github.com/Ambulr/soda-dsh-authoring) —— DSH skill / 插件制作手册
+
