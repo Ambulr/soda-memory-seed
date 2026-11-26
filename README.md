@@ -321,6 +321,6 @@ node scripts/verify-checks.mjs
 
 ## 作者其他项目
 
-- [soda-dsh-todo-nag](https://github.com/Ambulr/soda-dsh-todo-nag) —— DeepSeek Harness 的 todo 纪律守卫
-- [soda-dsh-authoring](https://github.com/Ambulr/soda-dsh-authoring) —— DSH skill / 插件制作手册
+- [dsh-soda-todo-nag](https://github.com/Ambulr/dsh-soda-todo-nag) —— DeepSeek Harness 的 todo 纪律守卫
+- [dsh-soda-authoring](https://github.com/Ambulr/dsh-soda-authoring) —— DSH skill / 插件制作手册
 
