@@ -1,0 +1,27 @@
+{
+  "files": [
+    "../README.md",
+    "../模板/AGENTS.md.example",
+    "../模板/CANDIDATES.md.example",
+    "../模板/MEMORY.md.example",
+    "../模板/README.md.example",
+    "../模板/记忆点.md.example"
+  ],
+  "ceiling": {
+    "AGENTS.md.example": 20000
+  },
+  "ceilingWarn": {
+    "AGENTS.md.example": 18000
+  },
+  "sectionMaxLines": 100,
+  "checkPaths": true,
+  "candidates": "../模板/CANDIDATES.md.example",
+  "sectionRefs": {
+    "target": "../README.md",
+    "scan": [
+      "../模板/AGENTS.md.example",
+      "../模板/CANDIDATES.md.example",
+      "../模板/README.md.example"
+    ]
+  }
+}

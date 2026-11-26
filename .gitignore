@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+# memlog 运行时自动生成，不进种子仓库
+/MEMORY-LOG.md
+/MEMORY-LOG-archive/
+# 作者自己的作品卡（版本/发布状态/内部路径），发布仓库不要它。
+# 注意：它在主仓库里已经跟踪，ignore 不会让它掉出主仓库 —— 只对新建的发布仓库生效。
+/作品卡.md

@@ -1,0 +1,6 @@
+# 统一换行：谁 clone 都拿到 LF。
+#
+# 为什么要有这个文件：这套东西的体检会报「文件是 CRLF 换行（git 里会产生整文件 diff）」。
+# 没有它的话，Windows 上 clone 下来会被 `core.autocrlf` 转成 CRLF ——
+# 一个劝你统一 LF 的仓库先自己破了规矩，第一次跑体检就是一屏提醒。
+* text=auto eol=lf
