@@ -251,6 +251,8 @@ node scripts/verify-checks.mjs
 
 别一次全上，会变成第二份工作：
 
+| 周次 | 做什么 |
+|---|---|
 | 第 1 周 | `AGENTS.md` + `MEMORY.md` + `git init` |
 | 第 2 周 | 写入判据 + 失效三规矩 |
 | 第 3 周 | 候选区 + 体检脚本，接进开工流程 |
